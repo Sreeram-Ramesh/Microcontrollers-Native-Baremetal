@@ -1,0 +1,10 @@
+# Directories to ignore
+build/
+pico-sdk/
+
+# Files to ignore
+*.txt
+*.cmake
+*.py
+sdkconfig
+sdkconfig.ci
